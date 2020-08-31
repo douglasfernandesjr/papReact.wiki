@@ -38,7 +38,7 @@ Para mais informações, veja a [Introdução ao JSX](https://pt-br.reactjs.org/
 
 **Importante:** no JSX _class_ é um palavra reservada devido ao ES6, para usarmos o atributo _class_ do HTML, devemos usar _className_.
 
-Passos
+### Passo a Passo
 1. Dentro da pasta _src_, crie uma pasta chamada _components_.
 2. Crie um arquivo chamado _Title.jsx_. [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t00/01/olamundo/src/components/Title.jsx)
 3. Altere o arquivo _App.js_:
