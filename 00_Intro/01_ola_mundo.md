@@ -53,7 +53,7 @@ Branch Final: [**t00/01**](https://github.com/douglasfernandesjr/papReact/tree/t
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/00...t00/01)
 
 
-# 03 - Primeiros Componentes
+## 03 - Primeiros Componentes
 
 No ReactJS existem duas formas diferentes de criar um componente, através de Classes ou de Funções.
 
