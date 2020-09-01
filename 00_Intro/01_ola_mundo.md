@@ -1,4 +1,4 @@
-# Olá, mundo!
+# 01 - Olá, mundo!
 
 O [ReactJS](https://pt-br.reactjs.org/) é uma lib desenvolvida em JavaScript para a criação de interfaces de usuário, usando o padrão de componentes. Foi criado e é mantido pelo Facebook.
 
@@ -36,7 +36,10 @@ _O S do SOLID não aprovou isso...._
 
 Para mais informações, veja a [Introdução ao JSX](https://pt-br.reactjs.org/docs/introducing-jsx.html) na documentação oficial.
 
-**Importante:** no JSX _class_ é um palavra reservada devido ao ES6, para usarmos o atributo _class_ do HTML, devemos usar _className_.
+**Importante:** 
+- No JSX _class_ é um palavra reservada devido ao ES6, para usarmos o atributo _class_ do HTML, devemos usar _className_.
+- Use sempre camelCase para atributos do html (tabIndex).
+
 
 ### Passo a Passo
 1. Dentro da pasta _src_, crie uma pasta chamada _components_.
