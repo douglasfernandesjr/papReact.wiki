@@ -1,6 +1,6 @@
 # 01 - Olá, mundo!
 
-O [ReactJS](https://pt-br.reactjs.org/) é uma lib desenvolvida em JavaScript para a criação de interfaces de usuário, usando o padrão de componentes. Foi criado e é mantido pelo Facebook.
+O [ReactJS](https://pt-br.reactjs.org/) é uma lib desenvolvida em JavaScript para a criação de interfaces de usuário, usando o padrão de componentes. Foi criada e é mantida pelo Facebook.
 
 ## Preparação do Ambiente
 
@@ -35,10 +35,11 @@ const element = <h1>Hello, world!</h1>;
 _O S do SOLID não aprovou isso...._
 
 Para mais informações, veja a [Introdução ao JSX](https://pt-br.reactjs.org/docs/introducing-jsx.html) na documentação oficial.
-
-**Importante:** 
 - No JSX _class_ é um palavra reservada devido ao ES6, para usarmos o atributo _class_ do HTML, devemos usar _className_.
 - Use sempre camelCase para atributos do html (tabIndex).
+
+
+**Nota 2:** Cempre coloquem o `exports default <nome do componente>`, no final do arquivo para simplificar a importação. Também é possível fazer direto na declaração.
 
 
 ### Passo a Passo
@@ -53,7 +54,7 @@ Branch Final: [**t00/01**](https://github.com/douglasfernandesjr/papReact/tree/t
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/00...t00/01)
 
 
-## 03 - Primeiros Componentes
+## 03 - Class e Function
 
 No ReactJS existem duas formas diferentes de criar um componente, através de Classes ou de Funções.
 
@@ -77,6 +78,31 @@ function CoolTitle() {
 }
 ```
 
+Ainda sobre funções, é possível declarar um função através de_arrow functions_, assim temos formas diferentes que criar o mesmo componente:
+
+_Hacker lvl 1_
+```
+function CoolTitle(props) {
+  const titulo = props.info ?? "Olá, mundo!";
+  return <h1>{titulo}</h1>;
+}
+```
+
+_Hacker lvl 2_
+
+```
+const CoolTitle = (props) => {
+  const titulo = props.info ?? "Olá, mundo!";
+  return <h1>{props.info}</h1>;
+};
+```
+
+_Hacker lvl 3_
+```
+const CoolTitle = props => <h1>{props.info ?? "Olá, mundo!"}</h1>;
+```
+
+
 
 ### Passo a Passo
 
@@ -86,3 +112,9 @@ function CoolTitle() {
 
 Branch Final: [**t00/02**](https://github.com/douglasfernandesjr/papReact/tree/t00/02) 
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/01...t00/02)
+
+
+## Desafio
+
+Crie um componente _Photo_, que recebe como parâmetro a url da imagem.
+
