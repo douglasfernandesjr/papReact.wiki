@@ -60,6 +60,8 @@ Podemos também limitar quando o _effect_ vai executar, através de um conjunto 
 
 ### Passo a Passo 4
 
+Multiplios
+
 Branch Final: [**t01/01**](https://github.com/douglasfernandesjr/papReact/tree/t00/01) 
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/02...t01/01)
 
