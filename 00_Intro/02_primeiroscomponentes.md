@@ -42,11 +42,16 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 ### Passo a Passo 2
 
 1. Dentro da pasta _src/components/Polaroid_
-  - Crie o arquivo _Polaroid.css_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/021/olamundo/src/components/Polaroid/Polaroid.jsx)
-  - Alterar _index.js_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/index.js)
-3. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/01...t01/020#diff-c3591d08cd74f82db37f053b1fa9fe03)
+  - Crie o arquivo _Polaroid.css_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/021/olamundo/src/components/Polaroid/Polaroid.css)
+  - Edite _Polaroid.jsx_, para adicionar o css e começar usar as props [Arquivo Final](https://github.com/douglasfernandesjr/papReact/compare/t01/020...t01/021#diff-b1fe9f5629997c9822ebc466c66c882a)
+2. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/020...t01/021#diff-c3591d08cd74f82db37f053b1fa9fe03)
 
 
+### Passo a Passo 3
+
+click
+
+### Passo a Passo 4
 
 Branch Final: [**t01/01**](https://github.com/douglasfernandesjr/papReact/tree/t00/01) 
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/02...t01/01)
