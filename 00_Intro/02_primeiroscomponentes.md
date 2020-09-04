@@ -32,8 +32,8 @@ Agora a ideia é criar um componente Polaroid, mostrando algumas coisas possibil
 
 1. Dentro da pasta _src/components_, crie a pasta _Polaroid_
 2. Dentro da pasta _src/components/Polaroid_
-  - Crie o arquivo _Polaroid.jsx_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/Polaroid.jsx)
-  - Crie o arquivo _index.js_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/index.js)
+    - Crie o arquivo _Polaroid.jsx_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/Polaroid.jsx)
+    - Crie o arquivo _index.js_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/index.js)
 3. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/01...t01/020#diff-c3591d08cd74f82db37f053b1fa9fe03)
 
 Branch Final: [**t01/01**](https://github.com/douglasfernandesjr/papReact/tree/t00/01) 
@@ -42,8 +42,8 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 ### Passo a Passo 2
 
 1. Dentro da pasta _src/components/Polaroid_
-  - Crie o arquivo _Polaroid.css_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/021/olamundo/src/components/Polaroid/Polaroid.css)
-  - Edite _Polaroid.jsx_, para adicionar o css e começar usar as props [Arquivo Final](https://github.com/douglasfernandesjr/papReact/compare/t01/020...t01/021#diff-b1fe9f5629997c9822ebc466c66c882a)
+    - Crie o arquivo _Polaroid.css_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/021/olamundo/src/components/Polaroid/Polaroid.css)
+    - Edite _Polaroid.jsx_, para adicionar o css e começar usar as props [Arquivo Final](https://github.com/douglasfernandesjr/papReact/compare/t01/020...t01/021#diff-b1fe9f5629997c9822ebc466c66c882a)
 2. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/020...t01/021#diff-c3591d08cd74f82db37f053b1fa9fe03)
 
 
@@ -55,8 +55,8 @@ Podemos também limitar quando o _effect_ vai executar, através de um conjunto 
 
 ### Passo a Passo 3
 1. Dentro da pasta _src/components/Polaroid_
-  - Edite _Polaroid.css_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/021...t01/022#diff-05c60b9e01ecd029fbe4f41de197676d)
-  - Edite _Polaroid.jsx_, para adicionarmos um evento de click na imagem. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/021...t01/022#diff-b1fe9f5629997c9822ebc466c66c882a)
+    - Edite _Polaroid.css_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/021...t01/022#diff-05c60b9e01ecd029fbe4f41de197676d)
+    - Edite _Polaroid.jsx_, para adicionarmos um evento de click na imagem. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/021...t01/022#diff-b1fe9f5629997c9822ebc466c66c882a)
 
 ### Passo a Passo 4
 
