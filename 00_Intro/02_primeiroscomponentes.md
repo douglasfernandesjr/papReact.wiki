@@ -26,12 +26,32 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 
 ## Polaroid
 
+Agora a ideia é criar um componente Polaroid, mostrando algumas coisas possibilidades do React, como o uso de CSS, e apresentando uma sugestão de formato para organização dos arquivos de um componente, retirada da [FAQ do React](https://pt-br.reactjs.org/docs/faq-structure.html).
 
-A branch que vamos usar como base é a branch [**t00/031**](https://github.com/douglasfernandesjr/papReact/tree/t00/031).
+### Passo a Passo 1
+
+1. Dentro da pasta _src/components_, crie a pasta _Polaroid_
+2. Dentro da pasta _src/components/Polaroid_
+  - Crie o arquivo _Polaroid.jsx_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/Polaroid.jsx)
+  - Crie o arquivo _index.js_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/index.js)
+3. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/01...t01/020#diff-c3591d08cd74f82db37f053b1fa9fe03)
+
+Branch Final: [**t01/01**](https://github.com/douglasfernandesjr/papReact/tree/t00/01) 
+Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/02...t01/01)
+
+### Passo a Passo 2
+
+1. Dentro da pasta _src/components/Polaroid_
+  - Crie o arquivo _Polaroid.css_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/021/olamundo/src/components/Polaroid/Polaroid.jsx)
+  - Alterar _index.js_ [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t01/020/olamundo/src/components/Polaroid/index.js)
+3. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/01...t01/020#diff-c3591d08cd74f82db37f053b1fa9fe03)
+
 
 
 Branch Final: [**t01/01**](https://github.com/douglasfernandesjr/papReact/tree/t00/01) 
 Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglasfernandesjr/papReact/compare/t00/02...t01/01)
+
 ## Desafio
 
-props + useState
+Jogo da Velha
+
