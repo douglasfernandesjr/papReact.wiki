@@ -6,7 +6,7 @@ A branch que vamos usar como base é a branch [**t00/02**](https://github.com/do
 
 ## state & useState
 
-_state_ é a forma de controlarmos variáveis locais em nossos componentes, podemos usar através da classe base _component_, ou através de _hooks_ com o _useState_. Podemos fazer o bind destas variáveis, com os nossos elementos HTML. 
+_state_ é a forma de controlarmos variáveis locais em nossos componentes, podemos usar através da classe base _component_, ou através de _hooks_ com o _[useState](https://pt-br.reactjs.org/docs/hooks-state.html)_. Podemos fazer o bind destas variáveis, com os nossos elementos HTML. 
 
 E também podemos usar os eventos do DOM, usando o seguinte formato: _onNomeDoEventoEmCamelCase_.
 - _onClick_
@@ -47,9 +47,16 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 2. Edite o arquivo _App.js_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/020...t01/021#diff-c3591d08cd74f82db37f053b1fa9fe03)
 
 
-### Passo a Passo 3
+### useEffect
 
-click
+_[useEffect](https://pt-br.reactjs.org/docs/hooks-effect.html)_ é o hook usando para executar ações quando acontece alguma alteração no componente, seja na sua criação, quando alguma state ou prop for alterada, ou quando o componente for destruído. 
+
+Podemos também limitar quando o _effect_ vai executar, através de um conjunto de states, ou somente uma vez, passando um array vazio.
+
+### Passo a Passo 3
+1. Dentro da pasta _src/components/Polaroid_
+  - Edite _Polaroid.css_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/021...t01/022#diff-05c60b9e01ecd029fbe4f41de197676d)
+  - Edite _Polaroid.jsx_, para adicionarmos um evento de click na imagem. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t01/021...t01/022#diff-b1fe9f5629997c9822ebc466c66c882a)
 
 ### Passo a Passo 4
 
@@ -58,5 +65,5 @@ Para ver as alteraçoes veja o [DIFF das alteraçoes](https://github.com/douglas
 
 ## Desafio
 
-Jogo da Velha
+Façam um jogo da velha em ReactJS
 
