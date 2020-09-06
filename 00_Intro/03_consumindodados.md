@@ -21,7 +21,7 @@ Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr
 
 ## Passo a Passo 2
 
-Agora vamos mudar o pouco, para usarmos controlarmos melhor como filtramos os dados.
+Agora vamos mudar um pouco, para adicionarmos um filtro de pesquisa.
 
 1. Dentro da pasta _src/components/PokemonSearch_.
     - Crie o arquivo _PokemonSearch.jsx_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t02/01...t02/02#diff-4fdbe1e6af208c572c5f25b4bc0822c8).
@@ -31,7 +31,7 @@ Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr
 
 ## Context
 
-Vamos criar agora o _context_ para compartilhar a informações entre os componentes internos.
+Vamos criar agora o _context_ para compartilhar as informações entre os componentes internos.
 Para usar o _context_ 
 - Criar o Contexto com _React.createContext_ (em um arquivo separado).
 - Usar o _\<MeuContexto\>.Provider_, no elemento principal que irá definir os dados.
