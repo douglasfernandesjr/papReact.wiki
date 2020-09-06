@@ -1,13 +1,11 @@
 # 03 - Consumindo e Compartilhando dados.
 
-O React nos fornece outras formas de compartilhar os dados entre componentes, além das props podemos usar o _[context](https://pt-br.reactjs.org/docs/context.html)_, criamos uma "contexto" aonde todos os componentes que estão dentro do contexto te acesso ao dados compartilhados. 
+O React nos fornece outras formas de compartilhar os dados entre componentes, além das props podemos usar o _[context](https://pt-br.reactjs.org/docs/context.html)_, criamos um "contexto" aonde todos os componentes que estão dentro do "contexto" tem acesso aos dados compartilhados. 
 
-O ReactJS, por ser um lib de UI, não tem uma solução propria para requisições AJAX. Desta forma podemos escolher o que vamos utilizar. Em muito projetos é o [Axios](https://github.com/axios/axios), mas aqui vamos utilizar o [Fetch API](https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch).
+## Passo a Passo 1 - AJAX
+O ReactJS, por ser um lib de UI, não tem uma solução própria para requisições AJAX (ou Client HTTP). Desta forma podemos escolher o que vamos utilizar, em muitos projetos o [Axios](https://github.com/axios/axios) é usado, mas aqui vamos utilizar o [Fetch API](https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch), que é uma API nativa do Browser. 
 
-
-
-## Passo a Passo 1
-Vamos fazer uma chamada simples  HTTP usando o [Fetch API](https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch), vamos usar a [PokeAPI](https://pokeapi.co/).
+Vamos usar a [PokeAPI](https://pokeapi.co/).
 
 **nota**: <></>  é o _fragment_, usando quando você precisar ter um elemento pai devido ao jsx, mas você não quer um elemento renderizado.
 
