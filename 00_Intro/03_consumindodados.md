@@ -24,7 +24,7 @@ Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr
 Agora vamos mudar um pouco, para adicionarmos um filtro de pesquisa.
 
 1. Dentro da pasta _src/components/PokemonSearch_.
-    - Crie o arquivo _PokemonSearch.jsx_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t02/01...t02/02#diff-4fdbe1e6af208c572c5f25b4bc0822c8).
+    - Edite o arquivo _PokemonSearch.jsx_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t02/01...t02/02#diff-4fdbe1e6af208c572c5f25b4bc0822c8).
 
 
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t02/01...t02/02)
@@ -49,7 +49,7 @@ Para usar o _context_
 5. Dentro da pasta _src/components/PokemonSearch_, crie o arquivo _PokemonBadge.css_ [Arquivo](https://github.com/douglasfernandesjr/papReact/compare/t02/02...t02/03#diff-0a59414bd9f6650b31da562e1ef768a2).
 6. Dentro da pasta _src/components/PokemonSearch_, crie o arquivo _PokemonBadge.jsx_ [Arquivo](https://github.com/douglasfernandesjr/papReact/compare/t02/02...t02/03#diff-070bad132efee8b1eef92e5b22b6931b).
 7. Dentro da pasta _src/components/PokemonSearch_, crie o arquivo _PokemonSearch.css_ [Arquivo](https://github.com/douglasfernandesjr/papReact/compare/t02/02...t02/03#diff-e4e73a52a84806e64c16b643ce5898e9).
-8. Dentro da pasta _src/components/PokemonSearch_, crie o arquivo _PokemonSearch.jsx_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t02/02...t02/03#diff-4fdbe1e6af208c572c5f25b4bc0822c8) [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t02/03/olamundo/src/components/PokemonSearch/PokemonSearch.jsx).
+8. Dentro da pasta _src/components/PokemonSearch_, edite o arquivo _PokemonSearch.jsx_ [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t02/02...t02/03#diff-4fdbe1e6af208c572c5f25b4bc0822c8) [Arquivo Final](https://github.com/douglasfernandesjr/papReact/blob/t02/03/olamundo/src/components/PokemonSearch/PokemonSearch.jsx).
 
 
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t02/02...t02/03)
