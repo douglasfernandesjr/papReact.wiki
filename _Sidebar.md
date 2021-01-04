@@ -5,4 +5,4 @@
 3. [Consumindo e Compartilhando dados.](https://github.com/douglasfernandesjr/papReact/wiki/03_consumindodados)
 ## Próximos Passos
 4. [Roteamento](https://github.com/douglasfernandesjr/papReact/wiki/04_roteamento)
-5. [Testes Automátizados](https://github.com/douglasfernandesjr/papReact/wiki/05_testes.md)
+5. [Testes Automátizados](https://github.com/douglasfernandesjr/papReact/wiki/05_testes)
