@@ -11,10 +11,21 @@ Para mais informações veja a página da [Documentação Oficial](https://pt-br
 ## Passo a Passo 1
 
 ### Primeiras modificações
-- Vamos deletar o arquivo App.Test.js. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-4878e226554745277101c497932279081c24edfc3ef95dba845835ebc47dcc2b)
-- Criar o arquivo jsconfig.json na raiz na nossa App. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-52ecc4ed819a8dc9decaceb87245187bd374fef58fe3756f9698de47dedcaeb7).
+- Vamos deletar o arquivo _App.Test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-4878e226554745277101c497932279081c24edfc3ef95dba845835ebc47dcc2b)
+- Criar o arquivo _jsconfig.json_ na raiz na nossa App. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-52ecc4ed819a8dc9decaceb87245187bd374fef58fe3756f9698de47dedcaeb7).
 
 
+### Criando um teste simples _CoolTitle_
+- Dentro da pasta _Components_, crie o arquivo _CoolTitle.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-49febb896415f2185ca6c93944307b593213cd25098d20f886b72278217de071)
 
+
+### Adicionando mais Testes 
+Na pasta _Components_ 
+- Altere o _Title.jsx_, para adicionar um id de teste. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-e57adfa0b33e5fc89f1522731c9951d173faa5488581369b798c929f6c7d238a)
+- Crie o arquivo _Title.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-4f04afa8380a5642f92baa606a41262616434817714d52a43fec7b848e849408)
+
+Na pasta _Pages_ 
+- Altere o _HomePage.jsx_, para adicionar um id de teste. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-d15705e701f5e935e451078c85dadaeb9abcb3c3c5660052ed78380beac396e5)
+- Crie o arquivo _HomePage.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-87548ea610bf0748e4545e90f02972cd405ed7284b7c1d692822a2591bf5539e)
 
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t03/04...t04/01)
