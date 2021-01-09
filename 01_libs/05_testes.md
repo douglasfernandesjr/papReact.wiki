@@ -4,8 +4,8 @@ Aqui vamos fazer uma pequena introdução aos testes unitários em React!
 
 O projeto padrão em React já vem configurado para a execução de testes unitário, para isso utiliza as seguintes libs:
 
-- [https://jestjs.io/](Jest)
-- [https://testing-library.com/docs/react-testing-library/intro/](Testing Library)
+- [Jest](https://jestjs.io/)
+- [Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
 - [CheetSheet](https://testing-library.com/docs/react-testing-library/cheatsheet)
 
 Para mais informações veja a página da [Documentação Oficial](https://pt-br.reactjs.org/docs/testing.html)
