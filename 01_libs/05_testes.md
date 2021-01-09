@@ -95,7 +95,7 @@ Na pasta _Components/Pokemon_
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04)
 
 
-<details><summary>Desafio!</summary>
+<details><summary>Desafio! (Clique para abrir)</summary>
 
 Crie o Teste unitário para o  PokemonSearch.jsx
 
