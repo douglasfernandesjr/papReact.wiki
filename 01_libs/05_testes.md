@@ -29,3 +29,17 @@ Na pasta _Pages_
 - Crie o arquivo _HomePage.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t03/03...t04/01#diff-87548ea610bf0748e4545e90f02972cd405ed7284b7c1d692822a2591bf5539e)
 
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t03/04...t04/01)
+
+
+## Passo a Passo 2 - Callbacks
+
+Na pasta _Components/Polaroid_ 
+- Altere o _Polaroid.jsx_, para adicionar um id de teste. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02#diff-00871639ed623062a2c436a68cf3bb648e814c56e0beaba2fad917248c50e216)
+- Crie o arquivo _Polaroid.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02#diff-8646026e62c103a87f2dd344faaf2ef06cb4fd7e9e8dfdf13ad0bbb9d8fb5736)
+
+Na pasta _Components/PolaroidList_ 
+- Crie o arquivo _PolaroidList.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02#diff-165fc8a2709a0ee7700d20dd8dc434aa137a55732a96262cc2435a0074700b8b)
+
+Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02)
+
+
