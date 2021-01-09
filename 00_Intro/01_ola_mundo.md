@@ -39,7 +39,7 @@ Para mais informações, veja a [Introdução ao JSX](https://pt-br.reactjs.org/
 - Use sempre camelCase para atributos do html (tabIndex).
 
 
-**Nota 2:** Cempre coloquem o `exports default <nome do componente>`, no final do arquivo para simplificar a importação. Também é possível fazer direto na declaração.
+**Nota 2:** Sempre coloquem o `exports default <nome do componente>`, no final do arquivo para simplificar a importação. Também é possível fazer direto na declaração.
 
 
 ### Passo a Passo
