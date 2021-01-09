@@ -5,6 +5,7 @@ Aqui vamos fazer uma pequena introdução aos testes unitários em React!
 O projeto padrão em React já vem configurado para a execução de testes unitário, para isso utiliza as seguintes libs:
 - [https://jestjs.io/](Jest)
 - [https://testing-library.com/docs/react-testing-library/intro/](Testing Library)
+ - [CheetSheet](https://testing-library.com/docs/react-testing-library/cheatsheet)
 
 Para mais informações veja a página da [Documentação Oficial](https://pt-br.reactjs.org/docs/testing.html)
 
@@ -31,7 +32,7 @@ Na pasta _Pages_
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t03/04...t04/01)
 
 
-## Passo a Passo 2 - Callbacks
+## Passo a Passo 2 - Funções
 
 Na pasta _Components/Polaroid_ 
 - Altere o _Polaroid.jsx_, para adicionar um id de teste. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02#diff-00871639ed623062a2c436a68cf3bb648e814c56e0beaba2fad917248c50e216)
@@ -41,5 +42,13 @@ Na pasta _Components/PolaroidList_
 - Crie o arquivo _PolaroidList.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02#diff-165fc8a2709a0ee7700d20dd8dc434aa137a55732a96262cc2435a0074700b8b)
 
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t04/01...t04/02)
+
+## Passo a Passo 2 - Context
+
+Na pasta _Components/PokemonSearch_ 
+- Crie o arquivo _PokemonBadge.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/02...t04/03#diff-68260461a8e84a3fb5269c95094282959b44b6ae88a9e4172200dcf5f3d52f88)
+
+
+Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t04/02...t04/03)
 
 
