@@ -71,14 +71,25 @@ npm install msw --save-dev
 
 ### Configurando o msw no projeto
 
-
-
-### Criando novos testes
-
 - Edite o arquivo _setupTests.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-d6576573dc1850616808b520264f0513122d11870912c9cc11d7e2486bb42775)
 - Dentro da pasta _src_, crie um nova pasta _mocks_.
 - Dentro da pasta _src/mocks_, crie o arquivo _handlers.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-07f4cdb4fe5bdb55dbc75c4d2f7e2f83440407f3b3438734dface6842160a540)
 - Dentro da pasta _src/mocks_, crie o arquivo _renderers.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-b7ef790e849e8fb2f8b8bb48b96846519f8160d06e660c0a7b80b4123fac2a94)
 - Dentro da pasta _src/mocks_, crie o arquivo _server.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-d6576573dc1850616808b520264f0513122d11870912c9cc11d7e2486bb42775)
+
+### Atualizando PokemonBadge.test.js 
+
+- Edite o arquivo _PokemonBadge.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-68260461a8e84a3fb5269c95094282959b44b6ae88a9e4172200dcf5f3d52f88)
+
+### Criando novos testes
+
+Na pasta _Components/Pokemon_
+
+- Altere o _PokemonCard.jsx_, para adicionar um tratamento adicional. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-77e4beffee8bf7374b42db035ab0f9c8b31a3ec31db1c55fa5fa26f3672460a8)
+- Crie o arquivo _PokemonCard.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-1fb5d872785ebccd3a404b5626b5c16f64a233fe51c54bd53c14d4ea6e9cc5b5)
+
+- Altere o _PokemonList.jsx_,  para adicionar ids de teste. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-334733385cde0c95d2f785c76fcc717b48aa3b09f990ae72101b9fe944033416)
+- Crie o arquivo _PokemonList.test.js_. [DIFF](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04#diff-fd1fb8dc2fc38141995416aa06c01e6ed2a525c528f4ef2c7ae177e22650f253)
+
 
 Para todas as alterações [DIFF completo](https://github.com/douglasfernandesjr/papReact/compare/t04/03...t04/04)
