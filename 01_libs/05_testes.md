@@ -1,4 +1,4 @@
-# 05 - Testes Automátizados
+# 05 - Testes Automatizados
 
 Aqui vamos fazer uma pequena introdução aos testes unitários em React!
 
