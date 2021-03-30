@@ -4,6 +4,7 @@ Como já foi falado, precisamos de outras libs, para conseguir criamos nossa apl
 
 Umas das principais funcionalidades que precisamos é para o roteamento de página, e para isso vamos usar o [React Router](https://reactrouter.com/), em específico vamos usar o [React Router DOM](https://reactrouter.com/web/guides/quick-start), que é a versão para a web.
 
+Este passo começa [nesta branch](https://github.com/douglasfernandesjr/papReact/tree/t02/04)
 
 ## Começando
 
